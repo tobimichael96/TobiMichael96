@@ -9,7 +9,7 @@
 <!-- SPOTIFY-TOP-TRACKS:START -->
 <h3 align="center">Spotify Top Tracks</h3>
 
-[Boys Noize - 1+1+1](https://open.spotify.com/track/0HYCcWOXQTPsY1AKLUDT3T)|[Interpol - This Mirror Weighs a Ton](https://open.spotify.com/track/6MsEmkwmyhQZSVeDNhQ2aH)|[James Morrison - Broken Strings](https://open.spotify.com/track/6jBUP2KCe821yqf1hiBqPR)
+[Interpol - This Mirror Weighs a Ton](https://open.spotify.com/track/6MsEmkwmyhQZSVeDNhQ2aH)|[Boys Noize - 1+1+1](https://open.spotify.com/track/0HYCcWOXQTPsY1AKLUDT3T)|[Interpol - See Out Loud](https://open.spotify.com/track/32rGbTvS1MXQ8ipl0Ap8e2)
 :---:|:---:|:---:
-<img src="https://i.scdn.co/image/ab67616d00001e0267d0caac98a187ccd10f77ac"/>|<img src="https://i.scdn.co/image/ab67616d00001e02a9d4720ac4088a6c58960235"/>|<img src="https://i.scdn.co/image/ab67616d00001e02f55d805b0d28c9d908bd6df7"/>
+<img src="https://i.scdn.co/image/ab67616d00001e02a9d4720ac4088a6c58960235"/>|<img src="https://i.scdn.co/image/ab67616d00001e0267d0caac98a187ccd10f77ac"/>|<img src="https://i.scdn.co/image/ab67616d00001e02a9d4720ac4088a6c58960235"/>
 <!-- SPOTIFY-TOP-TRACKS:END -->
